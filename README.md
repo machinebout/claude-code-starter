@@ -27,6 +27,14 @@ Or by hand, with no plugin system involved:
 
 Either way, copy `templates/CLAUDE.base.md` to your project root as `CLAUDE.md` and fill in the brackets.
 
+## Free browser tools
+
+Three single-page tools that run in your browser, with no sign-up and nothing uploaded:
+
+- [CLAUDE.md Generator](https://machinebout.github.io/claude-md-generator/): pick your stack, tick the rules, copy a clean `CLAUDE.md` or `AGENTS.md`.
+- [Permissions Builder](https://machinebout.github.io/claude-code-permissions/): build the `allow`, `ask` and `deny` rules of `settings.json` and catch rules that silently do nothing.
+- [Hooks Generator](https://machinebout.github.io/claude-code-hooks/): tick the hooks you want and copy a valid `hooks` block with its scripts.
+
 ## Good to know
 
 This is an independent project and is not made, endorsed or supported by Anthropic. The file formats
