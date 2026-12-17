@@ -1,0 +1,14 @@
+{
+  "name": "machinebout",
+  "description": "Starter files for Claude Code",
+  "owner": {
+    "name": "Machine Bout"
+  },
+  "plugins": [
+    {
+      "name": "project-starter",
+      "source": "./",
+      "description": "A /plan-first skill that investigates and plans before any edit, plus a fill-in CLAUDE.md template and a 12-point guide to writing instructions a coding agent follows."
+    }
+  ]
+}
