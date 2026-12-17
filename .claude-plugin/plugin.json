@@ -1,0 +1,17 @@
+{
+  "name": "project-starter",
+  "displayName": "Project Starter",
+  "version": "1.0.0",
+  "description": "A /plan-first skill that investigates and plans before any edit, plus a fill-in CLAUDE.md template and a 12-point guide to writing instructions a coding agent follows.",
+  "author": {
+    "name": "Machine Bout"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/machinebout/claude-code-starter",
+  "keywords": [
+    "planning",
+    "claude-md",
+    "starter"
+  ],
+  "homepage": "https://machinebout.gumroad.com/l/claude-code-starter-kit"
+}
