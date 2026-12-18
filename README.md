@@ -34,6 +34,8 @@ Three single-page tools that run in your browser, with no sign-up and nothing up
 - [CLAUDE.md Generator](https://machinebout.github.io/claude-md-generator/): pick your stack, tick the rules, copy a clean `CLAUDE.md` or `AGENTS.md`.
 - [Permissions Builder](https://machinebout.github.io/claude-code-permissions/): build the `allow`, `ask` and `deny` rules of `settings.json` and catch rules that silently do nothing.
 - [Hooks Generator](https://machinebout.github.io/claude-code-hooks/): tick the hooks you want and copy a valid `hooks` block with its scripts.
+- [SKILL.md Generator](https://machinebout.github.io/skill-md-generator/): build a skill file with valid frontmatter and catch the mistakes that fail quietly.
+- [Subagent Generator](https://machinebout.github.io/claude-code-subagent-generator/): build a custom subagent file with valid frontmatter and a starting system prompt.
 
 ## Good to know
 
